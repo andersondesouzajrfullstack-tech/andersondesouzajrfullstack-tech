@@ -26,6 +26,5 @@ Eu documento visualmente a lógica de estruturas de dados complexas para consult
 ---
 
 ### 📬 Vamos fechar negócios?
-* **Discord:** `SeuUsuarioDoDiscord`
-* **E-mail:** `seu-email@dominio.com`
-* **LinkedIn:** [Anderson de Souza Júnior](SEU_LINK_DO_LINKEDIN)
+* **E-mail:** [andersondesouzajr.fullstack@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=andersondesouzajr.fullstack@gmail.com")
+* **LinkedIn:** [Anderson de Souza Júnior](https://www.linkedin.com/in/anderson-de-souza-j%C3%BAnior-4791463b3/)
