@@ -1,16 +1,31 @@
-## Hi there 👋
+# 🎯 Anderson de Souza Júnior | Desenvolvedor Fullstack Vanilla
 
-<!--
-**andersondesouzajrfullstack-tech/andersondesouzajrfullstack-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor focado em construir soluções de software direto ao ponto para alavancar o faturamento, otimizar processos e resolver problemas reais de empresas e clientes. Sem rodeios acadêmicos: foco em lógica pura, código performático (Vanilla) e aplicabilidade real.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Minha Stack Técnica
+* **Front-end:** HTML5 | CSS3 | JavaScript (Vanilla) | React
+* **Back-end & Infra:** Node.js | Express
+* **Banco de Dados:** MySQL
+
+---
+
+### 🧠 Como eu trabalho e resolvo problemas
+* **Mentalidade Antifrágil:** Aprendizado ativo e focado na arquitetura do motor da linguagem.
+* **Comunicação Assíncrona Eficiente:** Alinhamento técnico via WhatsApp, E-mail e Discord sem reuniões desnecessárias.
+* **Foco no Cliente:** Código limpo feito para rodar rápido, reduzir custos de servidor e entregar valor imediato ao negócio.
+
+---
+
+### 📊 Meus Snippets e Resumos Técnicos (GitHub Gist)
+Eu documento visualmente a lógica de estruturas de dados complexas para consultas rápidas de engenharia. Veja meus gists principais:
+* [🔗 Como funcionam Estruturas de Dados: Arrays](SUBSTITUA_PELO_LINK_DO_SEU_GIST_DE_ARRAY)
+* [🔗 Como funcionam Estruturas de Dados: Matrizes](SUBSTITUA_PELO_LINK_DO_SEU_GIST_DE_MATRIZ)
+
+---
+
+### 📬 Vamos fechar negócios?
+* **Discord:** `SeuUsuarioDoDiscord`
+* **E-mail:** `seu-email@dominio.com`
+* **LinkedIn:** [Anderson de Souza Júnior](SEU_LINK_DO_LINKEDIN)
